@@ -1,0 +1,6 @@
+DeepSeekHarness.exe
+*.exe
+*.log
+.vs/
+bin/
+obj/
